@@ -1,40 +1,51 @@
-<!DOCTYPE html> <!-- Оголошує, що це HTML5 документ -->
-<html lang="uk"> <!-- Початок HTML, вказуємо мову (uk = українська) -->
+<!DOCTYPE html>
+<html lang="uk">
 
 <head>
-    <!-- "Голова": тут службова інформація для браузера -->
-    <meta charset="UTF-8"> <!-- Кодування тексту, щоб 'і' 'ї' відображались коректно -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Для мобільної адаптації -->
-
-    <title>Щоденник Ферми</title> <!-- Назва вкладки у браузері -->
-
-    <!-- Підключаємо наші стилі (Крок 4) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Щоденник Ферми - Головна</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <!-- "Тіло": тут весь вміст, який бачить користувач -->
 
     <!-- Шапка сайту -->
     <header class="header">
-        <div class="container"> <!-- 'container' - це наш обмежувач ширини -->
+        <div class="container">
             <h1> Щоденник Ферми</h1>
             <p>Ваш особистий помічник для обліку польових робіт</p>
         </div>
     </header>
 
-    <!-- Основний вміст -->
+    <!-- НОВИЙ БЛОК: Навігаційне меню -->
+    <nav class="navbar">
+        <div class="container">
+            <ul>
+                <li><a href="index.html" class="active">Головна</a></li>
+                <li><a href="fields.html">Мої Поля</a></li>
+                <li><a href="add-task.html">Додати Завдання</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Основний вміст сторінки -->
     <main class="main-content">
         <div class="container">
-            <h2>Вітаю на фермі!</h2>
-            <p>Це головна сторінка нашого... (і так далі)</p>
+            <h2>Останні завдання</h2>
 
-            <section class="tasks-preview">
-                <h3>Заплановані роботи (Приклад)</h3>
-                <ul> <!-- 'ul' - це маркований список -->
-                    <li>Поле №1: Оранка (10.10.2025)</li> <!-- 'li' - елемент списку -->
-                    <li>Поле №2: Внесення добрив (12.10.2025)</li>
-                </ul>
+            <section class="tasks-list">
+                <!-- Приклад завдання (пізніше буде динамічним) -->
+                <div class="task-item">
+                    <h3>Поле №1: Оранка</h3>
+                    <p><strong>Дата:</strong> 10.10.2025</p>
+                    <p><strong>Коментар:</strong> Глибока оранка перед зимою.</p>
+                </div>
+                <div class="task-item">
+                    <h3>Теплиця: Полив</h3>
+                    <p><strong>Дата:</strong> 12.10.2025</p>
+                    <p><strong>Коментар:</strong> Крапельний полив, 2 години.</p>
+                </div>
             </section>
         </div>
     </main>
@@ -42,7 +53,7 @@
     <!-- Підвал сайту -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Ваша Ферма. Лабораторна робота №1.</p>
+            <p>&copy; 2025 FarmLog.</p>
         </div>
     </footer>
 

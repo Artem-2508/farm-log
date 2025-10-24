@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додати Завдання - FarmLog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="container">
+            <h1> Щоденник Ферми</h1>
+            <p>Ваш особистий помічник для обліку польових робіт</p>
+        </div>
+    </header>
+
+    <!-- Навігаційне меню (таке саме, як на index.html) -->
+    <nav class="navbar">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="fields.html">Мої Поля</a></li>
+                <li><a href="add-task.html" class="active">Додати Завдання</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Основний вміст сторінки -->
+    <main class="main-content">
+        <div class="container">
+            <h2>Нове завдання</h2>
+
+            <!-- НОВИЙ БЛОК: Форма -->
+            <div class="form-container">
+                <form id="add-task-form">
+
+                    <!-- Група 1: Вибір поля -->
+                    <div class="form-group">
+                        <label for="task-field">Оберіть поле:</label>
+                        <select id="task-field" name="task-field" required>
+                            <option value="">-- Будь ласка, оберіть --</option>
+                            <option value="field1">Поле №1 (біля річки)</option>
+                            <option value="field2">Південне поле (кукурудза)</option>
+                            <option value="greenhouse1">Теплиця №1 (помідори)</option>
+                        </select>
+                    </div>
+
+                    <!-- Група 2: Назва роботи -->
+                    <div class="form-group">
+                        <label for="task-name">Назва роботи:</label>
+                        <input type="text" id="task-name" name="task-name" placeholder="Наприклад, 'Внесення добрив'"
+                            required>
+                    </div>
+
+                    <!-- Група 3: Дата -->
+                    <div class="form-group">
+                        <label for="task-date">Дата виконання:</label>
+                        <input type="date" id="task-date" name="task-date" required>
+                    </div>
+
+                    <!-- Група 4: Коментар -->
+                    <div class="form-group">
+                        <label for="task-comment">Коментар:</label>
+                        <textarea id="task-comment" name="task-comment" rows="4"
+                            placeholder="Додаткові нотатки (необов'язково)"></textarea>
+                    </div>
+
+                    <!-- Кнопка -->
+                    <div class="form-group">
+                        <button type="submit" class="button-primary">Зберегти завдання</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FarmLog.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
